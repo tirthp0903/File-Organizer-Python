@@ -1,9 +1,9 @@
 # File Organizer
 
-## About
+## 📌 About
 File Organizer is a Python project that automatically organizes files into different folders based on their file extensions.
 
-## Features
+## 🚀 Features
 - Automatically creates folders.
 - Organizes documents and PDFs.
 - Organizes images.
@@ -11,7 +11,7 @@ File Organizer is a Python project that automatically organizes files into diffe
 - Organizes audio files.
 - Organizes archive files.
 
-## Technologies Used
+## 🛠️ Technologies Used
 - Python
 - OS Module
 - Shutil Module
@@ -22,6 +22,22 @@ File Organizer is a Python project that automatically organizes files into diffe
 - Videos: MP4, AVI, MOV, WMV, FLV, WEBM
 - Audio: MP3, WAV, AAC, FLAC, OGG, M4A
 - Archives: ZIP, RAR, 7Z, TAR, GZ
+
+## 📂 Folder Structure
+
+After running the program, files will be organized like this:
+
+```text
+File Organizer/
+│
+├── PDFs/
+├── Images/
+├── Videos/
+├── Audio/
+├── Archives/
+│
+└── file_organizer.py
+```
 
 ## Author
 Tirth Patel
