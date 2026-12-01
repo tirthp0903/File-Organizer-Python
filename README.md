@@ -39,5 +39,30 @@ File Organizer/
 └── file_organizer.py
 ```
 
+## 📷 Output
+
+```text
+Before Running:
+File Organizer/
+├── document.pdf
+├── photo.jpg
+├── video.mp4
+├── song.mp3
+└── data.zip
+
+After Running:
+File Organizer/
+├── PDFs/
+│   └── document.pdf
+├── Images/
+│   └── photo.jpg
+├── Videos/
+│   └── video.mp4
+├── Audio/
+│   └── song.mp3
+└── Archives/
+    └── data.zip
+```
+
 ## Author
 Tirth Patel
